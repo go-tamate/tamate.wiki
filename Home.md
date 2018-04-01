@@ -13,3 +13,9 @@ Welcome to the tamate wiki!
 * スプレッドシートとDatabaseからSQLファイルもしくはカスタムフォーマット形式でデータを出力する
 * 出力されたファイルから差分データの出力
 * CUIベースのプラグインとして作成→アプリケーションに昇華
+
+# tamate の機能
+
+- datasource にある表形式のデータを統一の rows/column objectで取得することができる
+- datasource の表の column 定義を統一の schema object で取得することができる
+- 複数 datasource の schema または データの差分を取ることができる
